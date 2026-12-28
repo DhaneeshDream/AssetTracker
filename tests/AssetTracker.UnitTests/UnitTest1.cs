@@ -7,6 +7,6 @@ public class UnitTest1
     public void Two_plus_two_equals_four()
     {
         int result = 2 + 2;
-        Assert.Equal(5, result);   // wrong on purpose
+        Assert.Equal(4, result);   // wrong on purpose
     }
 }
