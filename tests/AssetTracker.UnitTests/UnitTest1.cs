@@ -3,7 +3,6 @@
 public class UnitTest1
 {
     [Fact]
-    [Fact]
     public void Two_plus_two_equals_four()
     {
         int result = 2 + 2;
