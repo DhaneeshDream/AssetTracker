@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AssetTracker.Api/AssetTracker.Api.csproj" />
+    <Project Path="src/AssetTracker.Core/AssetTracker.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AssetTracker.UnitTests/AssetTracker.UnitTests.csproj" />
+  </Folder>
+</Solution>
